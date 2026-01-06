@@ -1,0 +1,269 @@
+/* =======================================
+   ABOUT SECTION
+======================================= */
+
+.about {
+    padding: 80px 20px;
+    background: linear-gradient(135deg, #ffffff, #f6f6f6);
+}
+
+/* HEADER (TITLE) */
+.about-header {
+    text-align: center;
+    max-width: 900px;
+    margin: 0 auto 30px;
+}
+
+.about-title {
+    font-size: 36px;
+    font-weight: 700;
+    color: #0f2027;
+    margin-bottom: 7px;
+}
+
+.about-subtitle {
+    font-size: 18px;
+    color: #777;
+}
+
+/* CARD */
+.about-card {
+    max-width: 1400px;
+    margin: auto;
+    background: #ffffff;
+    border-radius: 28px;
+    overflow: hidden;
+    border: 1px solid rgba(0,0,0,0.08);
+    box-shadow: 0 30px 60px rgba(0,0,0,0.15);
+    display: flex;
+    flex-direction: column;
+}
+
+/* IMAGE */
+.about-image {
+    width: 100%;
+    height: 420px;
+    position: relative;
+}
+
+.about-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* IMAGE OVERLAY */
+.about-image::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to bottom,
+        rgba(0,0,0,0.15),
+        rgba(0,0,0,0.45)
+    );
+}
+
+/* CONTENT */
+.about-content {
+    padding: 80px 120px;
+}
+
+.about-content p {
+    font-size: 18px;
+    line-height: 1.9;
+    color: #555;
+    margin-bottom: 22px;
+}
+
+/* =======================================
+   RESPONSIVE
+======================================= */
+
+@media (max-width: 1024px) {
+    .about-content {
+        padding: 60px 60px;
+    }
+
+    .about-title {
+        font-size: 40px;
+    }
+}
+
+@media (max-width: 768px) {
+    .about-header {
+        margin-bottom: 50px;
+    }
+
+    .about-image {
+        height: 300px;
+    }
+
+    .about-content {
+        padding: 50px 35px;
+    }
+
+    .about-title {
+        font-size: 34px;
+    }
+
+    .about-subtitle {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .about {
+        padding: 80px 15px;
+    }
+
+    .about-image {
+        height: 240px;
+    }
+
+    .about-content {
+        padding: 40px 25px;
+    }
+
+    .about-title {
+        font-size: 28px;
+    }
+
+    .about-content p {
+        font-size: 16px;
+    }
+}
+
+/* =======================================
+   COUNTERS
+======================================= */
+
+.counters {
+    background: #ffffff;
+    padding: 80px 20px;
+}
+
+.counters .title {
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    font-size: 36px;
+    margin-bottom: 50px;
+    color: #000; /* Title hitam */
+}
+
+.counters .container {
+    display: flex;
+    justify-content: space-between; /* 5 items sejajar */
+    flex-wrap: nowrap; /* jangan wrap di desktop */
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.counter-box {
+    flex: 1 1 0; /* fleksibel, sama rata */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin: 0 10px;
+}
+
+.counter-box .icon {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.counter-wrapper {
+    display: flex;
+    align-items: baseline;
+    gap: 5px;
+    font-size: 28px;
+    font-weight: bold;
+    margin: 10px 0;
+    color: #000; /* angka dan unit hitam */
+}
+
+.counter-box h3 {
+    font-size: 16px;
+    color: #000; /* judul hitam */
+}
+
+/* =======================================
+   RESPONSIVE
+======================================= */
+
+/* TABLET */
+@media (max-width: 1024px) {
+    .counters .container {
+        justify-content: space-around;
+        flex-wrap: wrap; /* boleh wrap jadi 2 per row */
+    }
+
+    .counter-box {
+        flex: 1 1 45%;
+        margin: 15px;
+    }
+
+    .counter-wrapper {
+        font-size: 24px;
+    }
+
+    .counter-box h3 {
+        font-size: 15px;
+    }
+
+    .counter-box .icon {
+        width: 50px;
+        height: 50px;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 608px) {
+    .counters .container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .counter-box {
+        flex: 1 1 70%;
+        margin: 10px 0;
+    }
+
+    .counter-wrapper {
+        font-size: 22px;
+    }
+
+    .counter-box h3 {
+        font-size: 14px;
+    }
+
+    .counter-box .icon {
+        width: 45px;
+        height: 45px;
+    }
+}
+
+/* SMALL MOBILE */
+@media (max-width: 480px) {
+    .counter-wrapper {
+        font-size: 20px;
+    }
+
+    .counter-box h3 {
+        font-size: 13px;
+    }
+
+    .counter-box .icon {
+        width: 40px;
+        height: 40px;
+    }
+}
+
+
+.icon2 { width: 45px; height: 45px; object-fit: contain; margin-bottom: 0px; }

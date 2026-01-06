@@ -1,0 +1,253 @@
+/* ==============================
+   Mission dan Vision Section
+============================== */
+/* SECTION */
+.vision-mission {
+  background: #ffffff;
+  padding: 80px 20px 20px;
+}
+
+/* CONTAINER */
+.container {
+  max-width: 1200px;
+  margin: auto;
+  text-align: center;
+}
+
+/* TITLE */
+.section-title {
+  font-size: 2.8rem;
+  color: #000000;
+  margin-bottom: 70px;
+}
+
+/* WRAPPER */
+.vm-wrapper {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 60px;
+}
+
+/* CARD */
+.vm-card {
+  position: relative;
+  background: #ffffff;
+  padding: 60px 50px;
+  border-radius: 28px;
+  box-shadow: 0 25px 70px rgba(0,0,0,0.08);
+  text-align: left;
+  transition: all 0.4s ease;
+}
+
+/* HOVER */
+.vm-card:hover {
+  transform: translateY(-18px);
+  box-shadow: 0 40px 90px rgba(0,0,0,0.15);
+}
+
+/* ICON */
+.vm-card i {
+  font-size: 3rem;
+  color: crimson;
+  margin-bottom: 20px;
+  display: block;
+  text-align: center;
+}
+
+/* TITLE CARD */
+.vm-card h3 {
+  font-size: 2.2rem;
+  margin-bottom: 20px;
+  color: #222;
+  text-align: center;
+}
+
+/* TEXT */
+.vm-card p {
+  font-size: 1.15rem;
+  line-height: 1.8;
+  color: #555;
+  text-align: center;
+}
+
+/* LIST */
+.vm-card ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 10px;
+}
+
+.vm-card ul li {
+  position: relative;
+  padding-left: 35px;
+  margin-bottom: 18px;
+  font-size: 1.1rem;
+  color: #555;
+}
+
+/* BULLET */
+.vm-card ul li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  top: 2px;
+  color: #000000;
+  font-weight: bold;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .vm-wrapper {
+    grid-template-columns: 1fr;
+  }
+
+  .vm-card {
+    padding: 45px 35px;
+  }
+}
+
+/* MATIKAN ANIMASI DI MOBILE */
+@media (max-width: 768px),
+(prefers-reduced-motion: reduce) {
+  .vm-card,
+  .vm-card:hover {
+    transition: none !important;
+    transform: none !important;
+  }
+}
+
+/* ==============================
+   Center Plant Slider
+============================== */
+/* SECTION */
+.center-plant {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* CONTAINER */
+.slider-container {
+  width: 90vw;
+  max-width: 1000px;
+  aspect-ratio: 16 / 9;
+  position: relative;
+  overflow: hidden;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.35);
+  background: #000;
+}
+
+/* SLIDER */
+.slider {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+/* SLIDE */
+.slide {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  opacity: 0;
+  transform: scale(1.1);
+  transition: all 0.8s ease;
+}
+
+.slide.active {
+  opacity: 1;
+  transform: scale(1);
+  z-index: 1;
+}
+
+/* OVERLAY */
+.slide::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(0,0,0,0.6),
+    rgba(0,0,0,0.2)
+  );
+}
+
+/* TEXT */
+.slide-content {
+  position: absolute;
+  bottom: 40px;
+  left: 40px;
+  color: #fff;
+  max-width: 60%;
+  z-index: 2;
+}
+
+.slide-content h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.slide-content p {
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+/* CONTROLS */
+.controls {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 15px;
+  z-index: 10;
+}
+
+.controls button {
+  background: rgba(255,255,255,0.85);
+  border: none;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.controls button:hover {
+  background: #fff;
+  transform: scale(1.1);
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .slide-content {
+    left: 20px;
+    bottom: 20px;
+    max-width: 90%;
+  }
+
+  .slide-content h2 {
+    font-size: 22px;
+  }
+
+  .slide-content p {
+    font-size: 14px;
+  }
+}
+
+.center-plant {
+    display: flex;
+    flex-direction: column; /* PENTING */
+    align-items: center;
+    padding: 80px 0;
+    background: #ffffff;
+}
+.center-plant .section-title {
+    color: #000000;
+    margin-bottom: 10px;
+    font-size: 24px;
+}

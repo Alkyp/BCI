@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Coffee Landing Page</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style1.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style2.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style3.css') }}">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar" id="navbar">
+    <div class="logo">
+        <a href="{{ url_for('home') }}">
+            <img src="{{ url_for('static', filename='img/Logo beets crimson.png') }}" class="logo-img">
+        </a>
+    </div>
+
+    <!-- CENTER MENU -->
+    <nav class="nav-menu" id="navMenu">
+        <ul>
+            <li><a href="#home" class="nav-link">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#counters" class="nav-link">Benefits</a></li>
+            <li><a href="#vision-mission" class="nav-link">Visi&Misi</a></li>
+            <li><a href="#product" class="nav-link">Product</a></li>
+            <li><a href="#center" class="nav-link">Center</a></li>
+            <li><a href="#testimoni" class="nav-link">Testimoni</a></li>
+        </ul>
+    </nav>
+
+    <!-- RIGHT -->
+    <a href="#contact" class="contact-btn desktop">Contact</a>
+
+    <!-- HAMBURGER -->
+    <div class="menu-toggle" id="menuToggle">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+</header>
+
+<!-- HOME -->
+<section id="home" class="section hero">
+    <div class="hero-slider">
+        <img src="{{ url_for('static', filename='img/10000734501.jpg') }}" class="active">
+        <img src="{{ url_for('static', filename='img/purple-colored-powder-jar-purple-powder-generate-by-ai.jpg') }}">
+        <img src="{{ url_for('static', filename='img/tasty-radishes-bowl-marble.jpg') }}">
+    </div>
+
+    <div class="hero-text fade-up">
+        <span>ALWAYS FRESH, ALWAYS READY</span>
+        <h1>Fuel At Your<br>Fingertips</h1>
+        <a href="#about" class="cta-btn">Learn More</a>
+    </div>
+
+    <!--<div class="info-box fade-up delay">
+        Keep your workplace energized with great coffee, delicious snacks,
+        and thirst-quenching refreshments.
+    </div>-->
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+
+    <!-- TITLE DI ATAS CARD -->
+    <div class="about-header">
+        <h2 class="about-title">About BIT CENTER INDONESIA</h2>
+        <!--<p class="about-subtitle">
+            Functional food innovation from Indonesia
+        </p>-->
+    </div>
+
+    <!-- CARD -->
+    <div class="about-card">
+
+        <!-- IMAGE -->
+        <div class="about-image">
+            <img src="{{ url_for('static', filename='img/compressed_IMG_0106.jpg') }}" alt="Beets Center Indonesia">
+        </div>
+
+        <!-- CONTENT -->
+        <div class="about-content">
+            <p>
+                Beets Center Indonesia (BCI) adalah perusahaan Indonesia yang berfokus pada
+                pengolahan, riset, dan pengembangan produk berbasis beetroot sebagai
+                komoditas pangan fungsional masa depan.
+            </p>
+
+            <p>
+                Kami mengelola rantai produksi mulai dari budidaya, pascapanen,
+                hingga pengolahan menjadi produk siap konsumsi seperti beet powder,
+                beet chips, extract concentrates, functional beverages, dan
+                nutraceutical ingredients.
+            </p>
+
+            <p>
+                Dengan pendekatan teknologi dan riset modern, kami memastikan bahwa
+                nutrisi dan manfaat bit dapat dioptimalkan untuk pasar nasional
+                maupun internasional.
+            </p>
+
+            <p>
+                Sejak awal berdiri, kami mengusung filosofi bahwa bahan alam Indonesia
+                dapat menjadi solusi kesehatan global.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- COUNTERS -->
+<section class="counters" id="counters">
+    <h2 class="title">
+        Benefits of Beetroot
+        <img src="{{ url_for('static', filename='img/beetroot.png') }}" class="icon2">
+    </h2>
+
+    <div class="container">
+        <div class="counter-box">
+            <img src="{{ url_for('static', filename='img/carrots.png') }}" class="icon">
+            <div class="counter-wrapper">
+                <div class="counter" data-target="2">0</div>
+                <span class="counter-text">kali</span>
+            </div>
+            <h3>Karotenoid Wortel</h3>
+        </div>
+
+        <div class="counter-box">
+            <img src="{{ url_for('static', filename='img/banana.png') }}" class="icon">
+            <div class="counter-wrapper">
+                <div class="counter" data-target="15">0</div>
+                <span class="counter-text">kali</span>
+            </div>
+            <h3>Potasium Pisang</h3>
+        </div>
+
+        <div class="counter-box">
+            <img src="{{ url_for('static', filename='img/spinach.png') }}" class="icon">
+            <div class="counter-wrapper">
+                <div class="counter" data-target="14">0</div>
+                <span class="counter-text">kali</span>
+            </div>
+            <h3>Zat Besi Bayam</h3>
+        </div>
+
+        <div class="counter-box">
+            <img src="{{ url_for('static', filename='img/strawberry.png') }}" class="icon">
+            <div class="counter-wrapper">
+                <div class="counter" data-target="10">0</div>
+                <span class="counter-text">kali</span>
+            </div>
+            <h3>Antioksidan Strawberry</h3>
+        </div>
+
+        <div class="counter-box">
+            <img src="{{ url_for('static', filename='img/avocado.png') }}" class="icon">
+            <div class="counter-wrapper">
+                <div class="counter" data-target="25">0</div>
+                <span class="counter-text">kali</span>
+            </div>
+            <h3>Asam Folat Alpukat</h3>
+        </div>
+    </div>
+</section>
+
+<!-- Mission and Vision -->
+<section id="vision-mission" class="vision-mission">
+  <div class="container">
+    <h2 class="section-title">Vision & Mission</h2>
+
+    <div class="vm-wrapper">
+      <!-- VISION -->
+      <div class="vm-card vision">
+        <i class="fa-solid fa-bullseye"></i>
+        <h3>Our Vision</h3>
+        <p>
+          To become a leading platform in developing creative,
+          innovative, and globally competitive young generations
+          through technology-driven education.
+        </p>
+      </div>
+
+      <!-- MISSION -->
+      <div class="vm-card mission">
+        <i class="fa-solid fa-eye"></i>
+        <h3>Our Mission</h3>
+        <ul>
+          <li>Provide an inspiring and inclusive learning environment</li>
+          <li>Encourage collaboration and creativity</li>
+          <li>Develop skills aligned with global standards</li>
+          <li>Support continuous growth and innovation</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- PRODUCT -->
+<section class="product" id="product">
+    <div class="left">
+        <div class="product-info">
+            <h2 id="title">Healthy Salad</h2>
+            <h3 id="price">$24.00</h3>
+            <p id="desc">Fresh vegetables with healthy nutrition.</p>
+            <a id="shopee-link" href="https://shopee.co.id/produk1" target="_blank">
+                <img src="{{ url_for('static', filename='img/shopee.png') }}" alt="Shopee" class="shopee-logo">
+            </a>
+        </div>
+    </div>
+
+    <div class="right">
+        <div class="image-wrap">
+            <div class="main-img">
+                <img id="mainImage" class="rotate-in"
+                     src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c">
+            </div>
+
+            <div class="arc">
+                <!-- Thumb 1 -->
+                <div class="thumb active"
+                     data-title="Healthy Salad"
+                     data-price="$24.00"
+                     data-desc="Fresh vegetables with healthy nutrition."
+                     data-img="https://images.unsplash.com/photo-1546069901-ba9599a7e63c"
+                     data-shopee="https://shopee.co.id/produk1">
+                    <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c">
+                    <img src="{{ url_for('static', filename='img/shopee.png') }}" class="shopee-logo-thumb">
+                </div>
+
+                <!-- Thumb 2 -->
+                <div class="thumb"
+                     data-title="Fruit Bowl"
+                     data-price="$18.00"
+                     data-desc="Fresh fruits rich in vitamins."
+                     data-img="https://images.unsplash.com/photo-1512621776951-a57141f2eefd"
+                     data-shopee="https://shopee.co.id/produk2">
+                    <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd">
+                    <img src="{{ url_for('static', filename='img/shopee.png') }}" class="shopee-logo-thumb">
+                </div>
+
+                <!-- Thumb 3 -->
+                <div class="thumb"
+                     data-title="Veggie Mix"
+                     data-price="$20.00"
+                     data-desc="Balanced veggie mix for daily meal."
+                     data-img="https://images.unsplash.com/photo-1490645935967-10de6ba17061"
+                     data-shopee="https://shopee.co.id/produk3">
+                    <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061">
+                    <img src="{{ url_for('static', filename='img/shopee.png') }}" class="shopee-logo-thumb">
+                </div>
+
+                <!-- Thumb 4 -->
+                <div class="thumb"
+                     data-title="Chicken Salad"
+                     data-price="$26.00"
+                     data-desc="High protein chicken salad."
+                     data-img="https://images.unsplash.com/photo-1505253716362-afaea1a4a1d1"
+                     data-shopee="https://shopee.co.id/produk4">
+                    <img src="https://images.unsplash.com/photo-1505253716362-afaea1a4a1d1">
+                    <img src="{{ url_for('static', filename='img/shopee.png') }}" class="shopee-logo-thumb">
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Center plant section -->
+<section class="center-plant" id="center">
+    <div class="section-title">
+        <h2 color="#000000ff"class="about-title-center">About BIT CENTER INDONESIA</h2>
+    </div>
+    <div class="slider-container">
+        <div class="slider">
+
+        <div class="slide active" style="background-image:url('https://images.unsplash.com/photo-1505761671935-60b3a7427bad')">
+            <div class="slide-content">
+            <h2>Pegunungan</h2>
+            <p>Pemandangan pegunungan dengan udara segar dan suasana tenang.</p>
+            </div>
+        </div>
+
+        <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee')">
+            <div class="slide-content">
+            <h2>Hutan Hijau</h2>
+            <p>Keindahan hutan yang alami dan menyejukkan mata.</p>
+            </div>
+        </div>
+
+        <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1501785888041-af3ef285b470')">
+            <div class="slide-content">
+            <h2>Danau</h2>
+            <p>Refleksi alam yang damai di tepi danau.</p>
+            </div>
+        </div>
+
+        <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1469474968028-56623f02e42e')">
+            <div class="slide-content">
+            <h2>Petualangan</h2>
+            <p>Menikmati perjalanan dan kebebasan di alam terbuka.</p>
+            </div>
+        </div>
+
+        </div>
+
+        <div class="controls">
+        <button id="prev">❮</button>
+        <button id="next">❯</button>
+        </div>
+    </div>
+</section>
+
+<!-- TESTIMONI -->
+<section class="testimoni" id="testimoni">
+    <div class="section-title">
+        <h2 class="about-title-center">Testimoni</h2>
+        <h2 style="font-size: 32px; color: #c2c2c2ff;">Apa Kata Customers Kami</h2>
+
+    </div>
+
+    <div class="slider">
+        <button class="slider-btn prev">&#10094;</button>
+
+        <div class="slider-track" id="track">
+
+            <div class="testimoni-card"
+                data-name="Rina Putri"
+                data-role="Entrepreneur"
+                data-text="Desainnya modern dan sangat profesional."
+                data-img="https://i.pravatar.cc/150?img=9">
+                <img src="https://i.pravatar.cc/150?img=9">
+                <h4>Rina Putri</h4>
+                <span>Entrepreneur</span>
+            </div>
+
+            <div class="testimoni-card"
+                data-name="Andi Pratama"
+                data-role="Pelanggan"
+                data-text="Pelayanan cepat dan hasil memuaskan."
+                data-img="https://i.pravatar.cc/150?img=3">
+                <img src="https://i.pravatar.cc/150?img=3">
+                <h4>Andi Pratama</h4>
+                <span>Pelanggan</span>
+            </div>
+
+            <div class="testimoni-card"
+                data-name="Siti Aisyah"
+                data-role="Client"
+                data-text="Website responsif dan rapi."
+                data-img="https://i.pravatar.cc/150?img=5">
+                <img src="https://i.pravatar.cc/150?img=5">
+                <h4>Siti Aisyah</h4>
+                <span>Client</span>
+            </div>
+
+            <div class="testimoni-card"
+                data-name="Budi Santoso"
+                data-role="Owner UMKM"
+                data-text="Sangat membantu bisnis saya berkembang."
+                data-img="https://i.pravatar.cc/150?img=8">
+                <img src="https://i.pravatar.cc/150?img=8">
+                <h4>Budi Santoso</h4>
+                <span>Owner UMKM</span>
+            </div>
+
+        </div>
+
+        <button class="slider-btn next">&#10095;</button>
+    </div>
+</section>
+
+<!-- MODAL -->
+<div class="modal" id="modal">
+    <div class="modal-content">
+        <img id="modalImg">
+        <h3 id="modalName"></h3>
+        <small id="modalRole"></small>
+        <p id="modalText"></p>
+        <span class="close">Tutup</span>
+    </div>
+</div>
+
+<!-- SERVICES -->
+<section id="contact" class="section dark">
+    <div class="container fade-up">
+        <h2>Services</h2>
+        <p>Machine rental & bean delivery.</p>
+    </div>
+</section>
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
