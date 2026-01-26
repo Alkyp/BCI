@@ -58,7 +58,7 @@ document.addEventListener("DOMContentLoaded", () => {
     /* ==========================
        HERO SLIDER (SINGLE SOURCE)
     ========================== */
-    initAutoSlider(".slide", 4000, "#next", "#prev");
+   initAutoSlider(".hero-slider .slide", 4000, "#next", "#prev");
 
     /* ==========================
        PRODUCT INTERACTION
