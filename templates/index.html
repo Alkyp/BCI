@@ -13,6 +13,20 @@
     <link rel="stylesheet" href="{{ url_for('static', filename='css/style3.css') }}">
     <link rel="stylesheet" href="{{ url_for('static', filename='css/style4.css') }}">
 </head>
+<!-- VIDEO MODAL -->
+<div class="video-modal" id="videoModal">
+    <div class="video-modal-content">
+        <span class="close-video" id="closeVideo">&times;</span>
+
+        <iframe id="youtubeFrame"
+            src=""
+            frameborder="0"
+            allow="autoplay; encrypted-media"
+            allowfullscreen>
+        </iframe>
+    </div>
+</div>
+
 <body>
 
 <!-- NAVBAR -->
@@ -60,6 +74,9 @@
         <span>ALWAYS FRESH, ALWAYS READY</span>
         <h1>Fuel At Your<br>Fingertips</h1>
         <a href="#about" class="cta-btn">Learn More</a>
+        <button class="video-btn" id="openVideo">
+            <i class="fa-solid fa-play"></i> Lihat Video
+        </button>
     </div>
 
     <!--<div class="info-box fade-up delay">
@@ -68,65 +85,106 @@
     </div>-->
 </section>
 
-<!-- ABOUT -->
-<section class="about" id="about">
+<!-- ABOUT SECTION -->
+<section class="about-section" id="about">
 
-    <!-- TITLE DI ATAS CARD -->
-    <div class="about-header">
-        <h2 class="about-title">About BIT CENTER INDONESIA</h2>
-        <!--<p class="about-subtitle">
-            Functional food innovation from Indonesia
-        </p>-->
+    <!-- animated shapes -->
+    <div class="about-ornament">
+        <span></span>
+        <span></span>
+        <span></span>
     </div>
 
-    <!-- CARD -->
-    <div class="about-card">
+    <!-- content wrapper: TITLE + IMAGE + TEXT -->
+    <div class="about-content-wrapper">
+
+        <!-- TITLE -->
+        <div class="about-content-title">
+            <h2 style="color: black;">BEET CENTER INDONESIA</h2>
+        </div>
 
         <!-- IMAGE -->
-        <div class="about-image">
-            <img src="{{ url_for('static', filename='img/compressed_IMG_0106.jpg') }}" alt="Beets Center Indonesia">
+        <div class="about-content-image">
+            <img src="{{ url_for('static', filename='img/compressed_IMG_0106.jpg') }}" alt="Buah Bit">
         </div>
 
-        <!-- CONTENT -->
-        <div class="about-content">
+        <!-- TEXT -->
+        <div class="about-content-text">
             <p>
-                Beets Center Indonesia (BCI) adalah perusahaan Indonesia yang berfokus pada
-                pengolahan, riset, dan pengembangan produk berbasis beetroot sebagai
-                komoditas pangan fungsional masa depan.
+                CV. Agro Sehat Nusantara merupakan perusahaan yang bergerak di bidang pengolahan dan pengembangan produk pangan sehat berbasis bahan alami berkualitas tinggi. Perusahaan ini didirikan dengan tujuan untuk menghadirkan produk superfood yang tidak hanya bernutrisi tinggi, tetapi juga aman, murni, dan mudah dikonsumsi oleh berbagai kalangan masyarakat.
             </p>
 
             <p>
-                Kami mengelola rantai produksi mulai dari budidaya, pascapanen,
-                hingga pengolahan menjadi produk siap konsumsi seperti beet powder,
-                beet chips, extract concentrates, functional beverages, dan
-                nutraceutical ingredients.
-            </p>
-
-            <p>
-                Dengan pendekatan teknologi dan riset modern, kami memastikan bahwa
-                nutrisi dan manfaat bit dapat dioptimalkan untuk pasar nasional
-                maupun internasional.
-            </p>
-
-            <p>
-                Sejak awal berdiri, kami mengusung filosofi bahwa bahan alam Indonesia
-                dapat menjadi solusi kesehatan global.
+                Kami percaya bahwa kesehatan yang baik berawal dari asupan nutrisi alami yang tepat. Oleh karena itu, CV. Agro Sehat Nusantara berkomitmen untuk mengolah bahan baku pilihan melalui proses produksi yang higienis, berstandar, dan terkontrol, tanpa mengurangi kandungan nutrisi alami di dalamnya. Setiap produk yang kami hadirkan dirancang untuk mendukung gaya hidup sehat modern yang praktis namun tetap berlandaskan pada kekayaan alam Indonesia.
             </p>
         </div>
-
     </div>
+
 </section>
 
-<!-- COUNTERS -->
+
+
+<!-- BACKGROUND SECTION -->
+<section class="bg-section">
+
+    <!-- animated shapes -->
+    <div class="bg-ornament">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <!-- content wrapper -->
+    <div class="bg-content-wrapper">
+        <!-- TITLE -->
+        <div class="bg-content-title">
+            <h2>Latar Belakang Perusahaan</h2>
+        </div>
+
+        <!-- IMAGE -->
+        <div class="bg-content-image">
+            <img src="{{ url_for('static', filename='img/top-view-beets-table.jpg') }}" alt="Buah Bit">
+        </div>
+
+        <!-- TEXT / PARAGRAPH -->
+        <div class="bg-content-text">
+            <p>
+                Meningkatnya kesadaran masyarakat terhadap pentingnya gaya hidup sehat mendorong kebutuhan akan produk pangan yang tidak hanya mengenyangkan, 
+                tetapi juga memberikan manfaat kesehatan jangka panjang. Namun, masih banyak produk di pasaran yang mengandung bahan tambahan sintetis dan minim nilai gizi 
+                alami.
+            </p>
+
+            <p>
+                Melihat kondisi tersebut, CV. Agro Sehat Nusantara hadir sebagai solusi dengan menghadirkan produk berbasis buah bit (beetroot) 
+                yang dikenal sebagai superfood kaya antioksidan, vitamin, dan mineral penting bagi tubuh. Melalui pengolahan yang tepat dan berstandar, 
+                kami berupaya menjadikan buah bit sebagai produk fungsional yang praktis dikonsumsi sehari-hari tanpa menghilangkan khasiat alaminya.
+            </p>
+        </div>
+    </div>
+
+</section>
+
+
+<!-- COUNTERS SECTION -->
 <section class="counters" id="counters">
+
+    <!-- ornament animasi -->
+    <div class="counters-ornament">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <!-- title -->
     <h2 class="title">
         Benefits of Beetroot
-        <img src="{{ url_for('static', filename='img/beetroot.png') }}" class="icon2">
+        <img src="{{ url_for('static', filename='img/beetroot.png') }}" class="icon2" alt="Beetroot Icon">
     </h2>
 
+    <!-- counters container -->
     <div class="container">
         <div class="counter-box">
-            <img src="{{ url_for('static', filename='img/carrots.png') }}" class="icon">
+            <img src="{{ url_for('static', filename='img/carrots.png') }}" class="icon" alt="Carrots">
             <div class="counter-wrapper">
                 <div class="counter" data-target="2">0</div>
                 <span class="counter-text">kali</span>
@@ -135,7 +193,7 @@
         </div>
 
         <div class="counter-box">
-            <img src="{{ url_for('static', filename='img/banana.png') }}" class="icon">
+            <img src="{{ url_for('static', filename='img/banana.png') }}" class="icon" alt="Banana">
             <div class="counter-wrapper">
                 <div class="counter" data-target="15">0</div>
                 <span class="counter-text">kali</span>
@@ -144,7 +202,7 @@
         </div>
 
         <div class="counter-box">
-            <img src="{{ url_for('static', filename='img/spinach.png') }}" class="icon">
+            <img src="{{ url_for('static', filename='img/spinach.png') }}" class="icon" alt="Spinach">
             <div class="counter-wrapper">
                 <div class="counter" data-target="14">0</div>
                 <span class="counter-text">kali</span>
@@ -153,7 +211,7 @@
         </div>
 
         <div class="counter-box">
-            <img src="{{ url_for('static', filename='img/strawberry.png') }}" class="icon">
+            <img src="{{ url_for('static', filename='img/strawberry.png') }}" class="icon" alt="Strawberry">
             <div class="counter-wrapper">
                 <div class="counter" data-target="10">0</div>
                 <span class="counter-text">kali</span>
@@ -162,7 +220,7 @@
         </div>
 
         <div class="counter-box">
-            <img src="{{ url_for('static', filename='img/avocado.png') }}" class="icon">
+            <img src="{{ url_for('static', filename='img/avocado.png') }}" class="icon" alt="Avocado">
             <div class="counter-wrapper">
                 <div class="counter" data-target="25">0</div>
                 <span class="counter-text">kali</span>

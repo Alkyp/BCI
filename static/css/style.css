@@ -38,7 +38,7 @@ body {
 
 .navbar.shrink {
     height: 70px;
-    background: rgb(34, 34, 34);
+    background: rgb(255, 255, 255);
     backdrop-filter: blur(6px);
 }
 
@@ -57,7 +57,7 @@ body {
 }
 
 .nav-link {
-    color: #fff;
+    color: #000000;
     font-size: 15px;
     position: relative;
     padding-bottom: 4px;
@@ -70,7 +70,7 @@ body {
     bottom: 0;
     width: 0%;
     height: 2px;
-    background: #c7a17a;
+    background: crimson;
     transition: 0.3s;
 }
 
@@ -82,15 +82,15 @@ body {
 /* CONTACT BUTTON */
 .contact-btn {
     padding: 10px 22px;
-    border: 1px solid rgb(255, 255, 255);
-    color: rgb(255, 255, 255);
+    border: 1px solid rgb(0, 0, 0);
+    color: rgb(0, 0, 0);
     border-radius: 30px;
     font-size: 14px;
     transition: 0.3s;
 }
 
 .contact-btn:hover {
-    background: #c7a17a;
+    background: crimson;
     color: #111;
 }
 
